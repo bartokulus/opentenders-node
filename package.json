@@ -1,0 +1,8 @@
+{
+  "name":"opentenders-api-client","version":"1.0.0","type":"module",
+  "description":"Server-side public procurement client for OpenTenders",
+  "keywords":["procurement","tenders","contracts","open-data","opentenders"],
+  "homepage":"https://opentendersapi.com/tools",
+  "repository":"github:bartokulus/opentenders-node",
+  "exports":"./opentenders.mjs","files":["opentenders.mjs"],"engines":{"node":">=22"}
+}
